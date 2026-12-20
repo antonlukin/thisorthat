@@ -15,7 +15,7 @@ require_once(__DIR__ . '/../vendor/autoload.php');
  * Connect to database and return its instance
  */
 function get_database() {
-    $dotenv = Dotenv\Dotenv::create(dirname(__DIR__));
+    $dotenv = Dotenv\Dotenv::createImmutable(dirname(__DIR__));
     $dotenv->load();
 
     // Check required options

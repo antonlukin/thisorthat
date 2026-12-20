@@ -54,7 +54,7 @@ class engine
         $root_path = Flight::get('config.root_path');
 
         // Try to load dotenv
-        $dotenv = Dotenv\Dotenv::create(dirname($root_path));
+        $dotenv = Dotenv\Dotenv::createImmutable(dirname($root_path));
         $dotenv->load();
 
         // Check required options
