@@ -14,36 +14,20 @@
     "react-countup": "^6.5.3",
     "react-dom": "^18.3.1",
     "react-router-dom": "^7.18.8",
-    "react-scripts": "5.0.1",
     "react-textarea-autosize": "^8.5.9",
-    "sass": "^1.109.0",
+    "sass": "^2.2.0",
     "sweet-scroll": "^4.0.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "eject": "react-scripts eject",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "docs": "markdown-templator docs/views/index.html -p docs/files/ -o docs/"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
   "devDependencies": {
-    "markdown-templator": "git+https://github.com/antonlukin/markdown-templator.git"
+    "@vitejs/plugin-react": "^6.3.1",
+    "markdown-templator": "git+https://github.com/antonlukin/markdown-templator.git",
+    "vite": "^8.4.4",
+    "vite-plugin-svgr": "^5.2.0"
   }
 }

@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 
-import { ReactComponent as AboutIcon } from '../../images/about.svg';
-import { ReactComponent as AdminIcon } from '../../images/admin.svg';
-import { ReactComponent as ContactsIcon } from '../../images/contacts.svg';
-import { ReactComponent as LogoutIcon } from '../../images/logout.svg';
-import { ReactComponent as GoogleStoreIcon } from '../../images/googlestore.svg';
-import { ReactComponent as AppStoreIcon } from '../../images/appstore.svg';
+import AboutIcon from '../../images/about.svg?react';
+import AdminIcon from '../../images/admin.svg?react';
+import ContactsIcon from '../../images/contacts.svg?react';
+import LogoutIcon from '../../images/logout.svg?react';
+import GoogleStoreIcon from '../../images/googlestore.svg?react';
+import AppStoreIcon from '../../images/appstore.svg?react';
 
 import resetToken from '../../utils/logout';
 

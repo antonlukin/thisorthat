@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ReactComponent as BackIcon } from '../../images/back.svg';
+import BackIcon from '../../images/back.svg?react';
 
 import './styles.scss';
 
