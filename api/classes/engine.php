@@ -233,8 +233,7 @@ class engine
             $message['parameters'] = $parameters;
         }
 
-        Flight::json($message, $code, true, 'utf-8', JSON_UNESCAPED_UNICODE);
-        exit;
+        Flight::sendJson($message, $code);
     }
 
 
@@ -245,7 +244,6 @@ class engine
     {
         $message = ['ok' => true, 'result' => $result];
 
-        Flight::json($message, $code, true, 'utf-8', JSON_UNESCAPED_UNICODE);
-        exit;
+        Flight::sendJson($message, $code);
     }
 }
