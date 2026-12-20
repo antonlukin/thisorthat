@@ -1,4 +1,4 @@
-import { ReactComponent as LogoutIcon } from '../../images/logout.svg';
+import LogoutIcon from '../../images/logout.svg?react';
 
 import resetToken from '../../utils/logout';
 

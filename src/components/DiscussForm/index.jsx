@@ -1,7 +1,7 @@
 import { useState, useContext } from 'react';
 import TextareaAutosize from 'react-textarea-autosize';
 
-import { ReactComponent as SendIcon } from '../../images/send.svg';
+import SendIcon from '../../images/send.svg?react';
 
 import API from '../../api';
 import GameContext from '../../context';

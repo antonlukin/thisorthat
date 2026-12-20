@@ -1,8 +1,8 @@
 import { useState, useContext, useEffect } from 'react';
 
-import { ReactComponent as VoteIcon } from '../../images/vote.svg';
-import { ReactComponent as VotedIcon } from '../../images/voted.svg';
-import { ReactComponent as DiscussIcon } from '../../images/discuss.svg';
+import VoteIcon from '../../images/vote.svg?react';
+import VotedIcon from '../../images/voted.svg?react';
+import DiscussIcon from '../../images/discuss.svg?react';
 
 import GameContext from '../../context';
 import API from '../../api';

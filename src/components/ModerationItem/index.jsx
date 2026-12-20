@@ -1,7 +1,7 @@
 import { useState, useEffect, useContext } from 'react';
 
-import { ReactComponent as DeclineIcon } from '../../images/decline.svg';
-import { ReactComponent as ApproveIcon } from '../../images/approve.svg';
+import DeclineIcon from '../../images/decline.svg?react';
+import ApproveIcon from '../../images/approve.svg?react';
 
 import API from '../../api';
 import GameContext from '../../context';
